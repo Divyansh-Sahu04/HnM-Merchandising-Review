@@ -64,6 +64,4 @@ jupyter notebook notebooks/hm_merchandising_analysis.ipynb
 
 `tools/compact.py` shrinks the 3.5 GB transactions file to about 170 MB by replacing the 64-character customer IDs with integers, so the notebook runs on a normal laptop.
 
-## Credits
 
-The data exploration was guided by [rajeshsharma98/Personalized_Fashion_Recommendation](https://github.com/rajeshsharma98/Personalized_Fashion_Recommendation), [lucianod28's H&M analysis](https://lucianod28.github.io/Ada-project/Seasonality) and [obrunet's H&M EDA](https://obrunet.github.io/recommendation%20system/hm_personalized_fashion_eda). Data: H&M Group via Kaggle.
